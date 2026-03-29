@@ -1,0 +1,63 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js build / output
+.next/
+out/
+dist/
+build/
+
+# Production env files
+.env
+.env.local
+.env.*.local
+
+# Local env files for editors/IDE
+.envrc
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Coverage
+coverage/
+
+# Next / build cache
+.next/cache
+
+# Yarn Plug'n'Play
+.pnp.*
+
+# Turbo / pnpm / other caches
+.turbo/
+.parcel-cache/
+.cache/
+
+# Vercel / serverless
+.vercel/
+.vercel/output/
+.serverless/
+
+# Optional: ignore uploaded/large media (uncomment if you don't want to commit audio files)
+# public/sounds/*.mp3
